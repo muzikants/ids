@@ -1,4 +1,4 @@
-<img src="images/icon.png" width="96" alt="ids icon">
+<img src="images/icon.png" width="96" alt="The ids app icon, a chrome moth"> <img src="images/wordmark.png" width="96" alt="id in chrome letters">
 
 # ids
 
